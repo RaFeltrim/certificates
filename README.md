@@ -80,4 +80,4 @@
 
 ---
 
-*38 certificados no total. Última verificação dos links: dezembro de 2026.*
+*38 certificados no total. Coleção revisada na auditoria de repositórios de dezembro de 2026: certificados semelhantes mantidos como registros distintos quando são formações diferentes; links oficiais de verificação preservados.*
